@@ -1,0 +1,283 @@
+{
+  "cad2glb_version": "0.1.0",
+  "measured_at": "2026-12-27T17:21:18+01:00",
+  "environment": {
+    "platform": "Linux-6.12.115+-x86_64-with-glibc2.41",
+    "cpu": "Intel(R) Xeon(R) Processor",
+    "python": "3.12.16",
+    "numpy": "2.5.5"
+  },
+  "method": {
+    "runs": 5,
+    "warmup_runs_per_asset": 1,
+    "target": "godot",
+    "uv_mode": "box",
+    "uv_raster_resolution": 512,
+    "conversion_time": "Internal conversion time, including post-export verification",
+    "process_time": "Wall time of the complete CLI subprocess, including startup",
+    "welded_vertices": "Sum per mesh of unique output vertex positions",
+    "uv_coverage": "Unweighted mean across parts of unique UV pixels covered"
+  },
+  "assets": [
+    {
+      "sample": "mechanical_bracket.stl",
+      "input_bytes": 10884,
+      "input_triangles": 216,
+      "output_triangles": 216,
+      "input_vertices": 648,
+      "parts": 3,
+      "conversion_ms_median": 13.51,
+      "conversion_ms_min": 12.99,
+      "conversion_ms_max": 14.51,
+      "conversion_ms_runs": [
+        12.99,
+        13.16,
+        14.51,
+        13.53,
+        13.51
+      ],
+      "process_ms_median": 123.04140100604855,
+      "process_ms_runs": [
+        112.78124002274126,
+        109.84747501788661,
+        143.5923980025109,
+        123.04140100604855,
+        129.3900060118176
+      ],
+      "glb_bytes": 12524,
+      "size_m": [
+        0.12,
+        0.084,
+        0.06
+      ],
+      "checks": {
+        "godot": {
+          "status": "PASS",
+          "findings": []
+        },
+        "threejs": {
+          "status": "PASS",
+          "findings": []
+        },
+        "webgpu": {
+          "status": "PASS",
+          "findings": []
+        }
+      },
+      "welded_position_vertices": 114,
+      "glb_vertices": 250,
+      "glb_triangles": 216,
+      "uv_coverage_per_part": [
+        0.38690185546875,
+        0.115966796875,
+        0.324005126953125
+      ],
+      "uv_coverage_mean": 0.2756245930989583,
+      "uv_triangle_area_mean": 0.2752978584727071
+    },
+    {
+      "sample": "modular_crate.3mf",
+      "input_bytes": 1306,
+      "input_triangles": 36,
+      "output_triangles": 36,
+      "input_vertices": 24,
+      "parts": 3,
+      "conversion_ms_median": 12.77,
+      "conversion_ms_min": 12.17,
+      "conversion_ms_max": 13.97,
+      "conversion_ms_runs": [
+        13.97,
+        12.17,
+        12.77,
+        12.38,
+        13.5
+      ],
+      "process_ms_median": 110.52801902405918,
+      "process_ms_runs": [
+        110.25376099860296,
+        109.61923500872217,
+        117.33722599456087,
+        110.52801902405918,
+        115.54783998872153
+      ],
+      "glb_bytes": 5616,
+      "size_m": [
+        0.232,
+        0.204,
+        0.182
+      ],
+      "checks": {
+        "godot": {
+          "status": "PASS",
+          "findings": []
+        },
+        "threejs": {
+          "status": "PASS",
+          "findings": []
+        },
+        "webgpu": {
+          "status": "PASS",
+          "findings": []
+        }
+      },
+      "welded_position_vertices": 24,
+      "glb_vertices": 72,
+      "glb_triangles": 36,
+      "uv_coverage_per_part": [
+        0.4195556640625,
+        0.17926025390625,
+        0.210174560546875
+      ],
+      "uv_coverage_mean": 0.2696634928385417,
+      "uv_triangle_area_mean": 0.2702078314996543
+    },
+    {
+      "sample": "pen_cup_twopart.stl",
+      "input_bytes": 64084,
+      "input_triangles": 1280,
+      "output_triangles": 1280,
+      "input_vertices": 3840,
+      "parts": 2,
+      "conversion_ms_median": 22.11,
+      "conversion_ms_min": 21.13,
+      "conversion_ms_max": 32.42,
+      "conversion_ms_runs": [
+        32.42,
+        22.11,
+        21.52,
+        21.13,
+        22.2
+      ],
+      "process_ms_median": 128.4367500047665,
+      "process_ms_runs": [
+        171.3923320057802,
+        128.4367500047665,
+        119.79378099204041,
+        124.30166499689221,
+        129.3327219900675
+      ],
+      "glb_bytes": 53236,
+      "size_m": [
+        0.09,
+        0.122,
+        0.09
+      ],
+      "checks": {
+        "godot": {
+          "status": "PASS",
+          "findings": []
+        },
+        "threejs": {
+          "status": "PASS",
+          "findings": []
+        },
+        "webgpu": {
+          "status": "PASS",
+          "findings": []
+        }
+      },
+      "welded_position_vertices": 610,
+      "glb_vertices": 1354,
+      "glb_triangles": 1280,
+      "uv_coverage_per_part": [
+        0.553741455078125,
+        0.07964324951171875
+      ],
+      "uv_coverage_mean": 0.3166923522949219,
+      "uv_triangle_area_mean": 0.4506464121244032
+    },
+    {
+      "sample": "stress_gear_24k.stl",
+      "input_bytes": 1200084,
+      "input_triangles": 24000,
+      "output_triangles": 24000,
+      "input_vertices": 72000,
+      "parts": 2,
+      "conversion_ms_median": 213.58,
+      "conversion_ms_min": 209.51,
+      "conversion_ms_max": 226.97,
+      "conversion_ms_runs": [
+        213.58,
+        219.14,
+        226.97,
+        209.51,
+        210.9
+      ],
+      "process_ms_median": 334.375397011172,
+      "process_ms_runs": [
+        333.3506509952713,
+        334.375397011172,
+        338.6269440234173,
+        346.64087899727747,
+        317.4630349967629
+      ],
+      "glb_bytes": 921428,
+      "size_m": [
+        0.252,
+        0.045,
+        0.252
+      ],
+      "checks": {
+        "godot": {
+          "status": "PASS",
+          "findings": []
+        },
+        "threejs": {
+          "status": "PASS",
+          "findings": []
+        },
+        "webgpu": {
+          "status": "PASS",
+          "findings": []
+        }
+      },
+      "welded_position_vertices": 12000,
+      "glb_vertices": 24224,
+      "glb_triangles": 24000,
+      "uv_coverage_per_part": [
+        0.13653564453125,
+        0.16911697387695312
+      ],
+      "uv_coverage_mean": 0.15282630920410156,
+      "uv_triangle_area_mean": 0.18778505345782925
+    }
+  ],
+  "batch": {
+    "files": 4,
+    "target": "webgpu",
+    "conversion_ms_median": 263.38,
+    "process_ms_median": 380.43675301014446,
+    "conversion_ms_runs": [
+      255.29,
+      249.09,
+      293.88,
+      263.38,
+      306.49
+    ],
+    "process_ms_runs": [
+      372.00526101514697,
+      350.2462199830916,
+      404.44116899743676,
+      380.43675301014446,
+      452.9095920152031
+    ],
+    "checks": [
+      {
+        "sample": "mechanical_bracket.stl",
+        "status": "PASS"
+      },
+      {
+        "sample": "modular_crate.3mf",
+        "status": "PASS"
+      },
+      {
+        "sample": "pen_cup_twopart.stl",
+        "status": "PASS"
+      },
+      {
+        "sample": "stress_gear_24k.stl",
+        "status": "PASS"
+      }
+    ]
+  }
+}
