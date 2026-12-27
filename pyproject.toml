@@ -1,0 +1,58 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cad2glb"
+version = "0.1.0"
+description = "Zero-Blender CLI that turns raw CAD/AI .stl and .3mf meshes into UV-unwrapped, scale-normalized, game-ready .glb assets with built-in engine preflight checks."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+  { name = "TrixxLab" }
+]
+keywords = ["glb", "gltf", "stl", "3mf", "cad", "godot", "unity", "threejs", "webgpu", "gamedev", "uv-unwrap"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Multimedia :: Graphics :: 3D Modeling",
+]
+dependencies = [
+  "numpy>=1.26.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+  "ruff>=0.9.0",
+]
+
+[project.scripts]
+cad2glb = "cad2glb.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cad2glb"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v"
+filterwarnings = ["error"]
+pythonpath = ["tests"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["cad2glb"]
+known-local-folder = ["fixtures"]
